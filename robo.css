@@ -1,0 +1,191 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 210px;
+}
+.head{
+    width: 130px;
+    height: 120px;
+    /* background-color: rgb(55, 221, 14); */
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    
+    border-radius: 50% 50% 2px 2px;
+    position: absolute;
+    display: flex;
+    gap: 45px;
+    border: 1px solid black;
+}
+.eye{
+    width: 13px;
+    height: 13px;
+    /* background-color: black; */
+    background: linear-gradient(135deg, #0f0f0f, #2c2c2c);
+
+    border-radius: 50%;
+    margin-top: 80px;
+    left: 28px;
+    position: relative;
+    
+}
+.rectangle{
+    height: 150px;
+    /* background-color: rgb(55, 221, 14); */
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    width:130px;
+    margin-top: 130px;
+    border-radius: 0 0 30% 30%;
+    display: flex;
+    border: 1px solid black;
+    /* position: absolute; */
+    
+}
+#l1{
+    width: 20px;
+    height: 110px;
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    /* background-color: rgb(55, 221, 14); */
+    position: relative;
+    margin-top: 265px;
+    border: 1px solid black;
+    border-radius: 50% 40% 50% 40% ;
+    right: 21px;
+    
+    z-index:-1;
+}
+.leg{
+    position: absolute;
+    display: flex;
+    
+}
+#l2{
+    width: 20px;
+    z-index:-1;
+    height: 110px;
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    /* background-color: rgb(55, 221, 14); */
+    position: relative;
+    margin-top: 265px;
+    border: 1px solid black;
+    border-radius: 50% 40% 50% 40% ;
+    left: 21px;
+    
+}
+
+.hand{
+    position: absolute;
+    display: flex;
+}
+#h1{
+    width: 15px;
+    height: 90px;
+    /* background-color: rgb(55, 221, 14); */
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    top: 190px;
+    right: 70px;
+    border: 1px solid black;
+    border-radius: 45% 45% 45% 45%;
+    position: relative;
+    z-index: -1;
+}
+#h2{
+    width: 15px;
+    height: 90px;
+    border: 1px solid black;
+    /* background-color: rgb(55, 221, 14); */
+    background: linear-gradient(135deg, #39ff14, #0f9b0f);
+    top: 190px;
+    left: 70px;
+    border-radius: 45% 45% 45% 45%;
+    position: relative;
+    z-index: -1;
+}
+.container:hover .eye{
+    animation: changeeye 1s infinite ease-in-out;
+}
+@keyframes changeeye {
+    0%   { transform: scaley(1,); }
+    50%  { transform: scaley(0.1); }
+    100% { transform: scaley(1); }
+}
+
+.container:hover #h1 {
+  animation: handLeft 1s infinite ease-in-out;
+}
+
+.container:hover #h2 {
+  animation: handRight 1s infinite ease-in-out;
+}
+.container:hover .rectangle {
+  animation: body 1s infinite ease-in-out;
+}
+
+/* @keyframes handLeft {
+  0% { transform: rotate(0deg) translateY(0); }
+  50% { transform: rotate(-90deg) translateY(-25px); }
+  100% { transform: rotate(180deg) translateY(0); }
+} */
+
+@keyframes handRight {
+  0%, 100% { transform: translateY(0); }
+  25%      { transform: translateY(-20px); }
+  50%      { transform: translateY(-40px); }
+  75%      { transform: translateY(-20px); }
+    0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-2deg); }
+  50%  { transform: rotate(2deg); }
+  75%  { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+@keyframes handLeft {
+  0%, 100% { transform: translateY(0); }
+  25%      { transform: translateY(-20px); }
+  50%      { transform: translateY(-40px); }
+  75%      { transform: translateY(-20px); }
+    0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-2deg); }
+  50%  { transform: rotate(2deg); }
+  75%  { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes body {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(-2deg); }
+  50%  { transform: rotate(2deg); }
+  75%  { transform: rotate(-2deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes walkLeft {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+
+@keyframes walkRight {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(10px); }
+}
+
+.container:hover #l1 {
+  animation: walkLeft 0.6s infinite ease-in-out;
+}
+
+.container:hover #l2 {
+  animation: walkRight 0.6s infinite ease-in-out;
+}
+.cap {
+      position: absolute;
+      top: 193px;
+      left: 713px;
+      width: 110px;
+      height: 40px;
+      z-index: 1;
+      background: #222;
+      border-top-left-radius: 50% 100%;
+      border-top-right-radius: 50% 100%;
+      border-bottom: 5px solid whitesmoke;
+    }
